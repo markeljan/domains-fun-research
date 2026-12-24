@@ -1,0 +1,26 @@
+{
+  "name": "domains-fun-research",
+  "version": "1.0.0",
+  "description": "Estimate domain resale prices, compare sales, find potential buyer audiences and search verified public listings without signing in.",
+  "author": {
+    "name": "domains.fun",
+    "url": "https://domains.fun"
+  },
+  "homepage": "https://domains.fun/agents#public",
+  "repository": "https://github.com/markeljan/domains-fun-research",
+  "license": "Proprietary",
+  "keywords": [
+    "domains",
+    "domain-names",
+    "appraisal",
+    "domain-research",
+    "marketplace"
+  ],
+  "displayName": "domains.fun Research",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Estimate roastclub.com as a fictional example. What supports the range?",
+    "Suggest two audiences for the example name roastclub.com.",
+    "Find verified public listings containing the word orbit."
+  ]
+}

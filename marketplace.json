@@ -1,0 +1,16 @@
+{
+  "name": "domains-fun",
+  "owner": {
+    "name": "domains.fun",
+    "email": "support@domains.fun"
+  },
+  "plugins": [
+    {
+      "name": "domains-fun-research",
+      "source": "./",
+      "description": "Estimate domain resale prices, compare sales, find potential buyer audiences and search verified public listings without signing in.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "fun.domains/public",
+  "title": "domains.fun public research",
+  "description": "Estimate a domain, find public listings and explore buyer ideas without signing in.",
+  "version": "1.0.0",
+  "websiteUrl": "https://domains.fun/agents#public",
+  "icons": [
+    {
+      "src": "https://domains.fun/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://public.domains.fun/mcp"
+    }
+  ]
+}
