@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dfun": {
+      "type": "http",
+      "url": "https://public.domains.fun/mcp"
+    }
+  }
+}

@@ -22,6 +22,16 @@ copilot mcp list
 
 Look for `dfun (http)` under plugin servers.
 
+### Grok Build
+
+Check the [plugin manifest](https://github.com/markeljan/domains-fun-research/blob/v1.0.2/.grok-plugin/plugin.json) and [server](https://github.com/markeljan/domains-fun-research/blob/v1.0.2/.mcp.json). Install directly from our GitHub release.
+
+```sh
+grok plugin install markeljan/domains-fun-research@v1.0.2
+```
+
+Review the source in the terminal. Confirm only if you trust it. If the CLI asks you to repeat the command with `--trust`, do so only after review. Then run `grok mcp list-tools dfun`. Expect the three tools below. Use `grok mcp doctor dfun` to check the plugin endpoint.
+
 ### Google Antigravity
 
 ```sh
@@ -29,7 +39,7 @@ agy plugin install https://github.com/markeljan/domains-fun-research
 agy plugin list --json
 ```
 
-The Antigravity client reads [.antigravity-plugin/plugin.json](https://github.com/markeljan/domains-fun-research/blob/main/.antigravity-plugin/plugin.json) and [mcp_config.json](https://github.com/markeljan/domains-fun-research/blob/main/mcp_config.json) in the repository. For a single-client archive, [download the native plugin](https://domains.fun/downloads/domains-fun-antigravity.zip), extract it, then use `agy plugin validate --strict` on the extracted folder. In a mixed repository the validator can warn that two files for other clients are ignored.
+The Antigravity client reads [.antigravity-plugin/plugin.json](https://github.com/markeljan/domains-fun-research/blob/main/.antigravity-plugin/plugin.json) and [mcp_config.json](https://github.com/markeljan/domains-fun-research/blob/main/mcp_config.json) in the repository. For a single-client archive, [download the native plugin](https://domains.fun/downloads/domains-fun-antigravity.zip), extract it, then use `agy plugin validate --strict` on the extracted folder. In a mixed repository the validator can warn that files for other clients are ignored.
 
 ### Kiro
 
@@ -41,7 +51,7 @@ https://github.com/markeljan/domains-fun-research
 
 ### Other clients
 
-The root [plugin.json](https://github.com/markeljan/domains-fun-research/blob/main/plugin.json), [mcp.json](https://github.com/markeljan/domains-fun-research/blob/main/mcp.json) and skill implement the [Agent Plugins 1.0 format](https://agent-plugins.org/). [Download the portable plugin](https://domains.fun/downloads/domains-fun-research.zip) if your client accepts a local folder. For Cursor, Grok Build, VS Code, Claude, ChatGPT and other clients that support a remote MCP connection, choose the client in [public setup](https://domains.fun/agents#public). Use Streamable HTTP with no authentication or extra headers.
+The root [plugin.json](https://github.com/markeljan/domains-fun-research/blob/main/plugin.json), [mcp.json](https://github.com/markeljan/domains-fun-research/blob/main/mcp.json) and skill implement the [Agent Plugins 1.0 format](https://agent-plugins.org/). [Download the portable plugin](https://domains.fun/downloads/domains-fun-research.zip) if your client accepts a local folder. For Cursor, VS Code, Claude, ChatGPT and other clients that support a remote MCP connection, choose the client in [public setup](https://domains.fun/agents#public). Use Streamable HTTP with no authentication or extra headers.
 
 ### Just the skill
 
@@ -61,12 +71,12 @@ The single server is [public.domains.fun/mcp](https://public.domains.fun/mcp). I
 | `buyer_ideas` | Suggest potential audiences and use cases. The ideas do not indicate buyer interest. |
 | `find_listings` | Search public listings on domains.fun. |
 
-The service receives the requested domain or search filters. The standalone skill can use [the plan endpoint](https://domains.fun/developers#plan) when no MCP connection is available. Use a public example for an unreleased project. Keep credentials, email addresses, private lists and notes out of prompts. Reference prices can be stale or missing. An actual offer may differ from the estimate. Check availability separately.
+The service receives the requested domain or search filters. When no MCP connection is available, the standalone skill can send one domain to [the plan endpoint](https://domains.fun/developers#plan) at `https://domains.fun/api/v1/plan?evidence=summary`. Use a public example for an unreleased project. Keep credentials, email addresses, private lists and notes out of prompts. Reference prices can be stale or missing. An actual offer may differ from the estimate. Check availability separately.
 
 There is no access to your private workspace, registrar or payment account. These tools cannot publish listings, message a buyer, register a domain, change DNS or accept an offer. For your own portfolio, use the [separate OAuth connector](https://domains.fun/agents).
 
 ## Remove the plugin
 
-Use the plugin manager in the client that installed it. In Copilot CLI, run `copilot plugin uninstall domains-fun-research@domains-fun`. In Antigravity use `agy plugin uninstall domains-fun-research`. Remove any separately installed skill on its own.
+Use the plugin manager in the client that installed it. In Copilot CLI, run `copilot plugin uninstall domains-fun-research@domains-fun`. In Grok Build, run `grok plugin uninstall domains-fun-research`. In Antigravity use `agy plugin uninstall domains-fun-research`. Remove any separately installed skill on its own.
 
 [Support](https://domains.fun/support) · [Privacy](https://domains.fun/privacy) · [Terms](https://domains.fun/terms) · [License](LICENSE) · [Checksums](https://domains.fun/downloads/SHA256SUMS)

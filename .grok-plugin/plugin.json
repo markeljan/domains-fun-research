@@ -1,0 +1,20 @@
+{
+  "name": "domains-fun-research",
+  "version": "1.0.2",
+  "description": "Estimate domain resale prices, compare sales, find potential buyer audiences and search verified public listings without signing in.",
+  "author": {
+    "name": "domains.fun",
+    "url": "https://domains.fun"
+  },
+  "homepage": "https://domains.fun/agents#public",
+  "repository": "https://github.com/markeljan/domains-fun-research",
+  "license": "Proprietary",
+  "keywords": [
+    "domains",
+    "domain-names",
+    "appraisal",
+    "domain-research",
+    "marketplace"
+  ],
+  "logo": "assets/logo.png"
+}
