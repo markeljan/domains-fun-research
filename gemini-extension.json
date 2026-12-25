@@ -1,0 +1,16 @@
+{
+  "name": "domains-fun-research",
+  "version": "1.0.3",
+  "description": "Estimate domain resale prices, compare sales, find potential buyer audiences and search verified public listings without signing in.",
+  "mcpServers": {
+    "dfun": {
+      "type": "http",
+      "url": "https://public.domains.fun/mcp",
+      "includeTools": [
+        "appraise_domain",
+        "buyer_ideas",
+        "find_listings"
+      ]
+    }
+  }
+}
