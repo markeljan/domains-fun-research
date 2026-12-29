@@ -41,10 +41,10 @@ Look for `dfun (http)` under plugin servers.
 
 ### Grok Build
 
-Check the [plugin manifest](https://github.com/markeljan/domains-fun-research/blob/v1.1.0/.grok-plugin/plugin.json) and [server](https://github.com/markeljan/domains-fun-research/blob/v1.1.0/.mcp.json). Install directly from our GitHub release.
+Check the [plugin manifest](https://github.com/markeljan/domains-fun-research/blob/v1.1.1/.grok-plugin/plugin.json) and [server](https://github.com/markeljan/domains-fun-research/blob/v1.1.1/.mcp.json). Install directly from our GitHub release.
 
 ```sh
-grok plugin install markeljan/domains-fun-research@v1.1.0
+grok plugin install markeljan/domains-fun-research@v1.1.1
 ```
 
 Review the source in the terminal. Confirm only if you trust it. If the CLI asks you to repeat the command with `--trust`, do so only after review. Then run `grok mcp list-tools dfun`. Expect the three tools below. Use `grok mcp doctor dfun` to check the plugin endpoint.
@@ -53,10 +53,10 @@ Review the source in the terminal. Confirm only if you trust it. If the CLI asks
 
 For organizations using Gemini Code Assist Standard or Enterprise. Google moved individual free, Pro and Ultra users to [Antigravity CLI](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/).
 
-Review [gemini-extension.json](https://github.com/markeljan/domains-fun-research/blob/v1.1.0/gemini-extension.json) and the [skill](skills/domain-research/SKILL.md). The extension allows only the three public tools listed below. Use a new installation or keep your existing public server and add just the skill.
+Review [gemini-extension.json](https://github.com/markeljan/domains-fun-research/blob/v1.1.1/gemini-extension.json) and the [skill](skills/domain-research/SKILL.md). The extension allows only the three public tools listed below. Use a new installation or keep your existing public server and add just the skill.
 
 ```sh
-gemini extensions install https://github.com/markeljan/domains-fun-research --ref=v1.1.0
+gemini extensions install https://github.com/markeljan/domains-fun-research --ref=v1.1.1
 ```
 
 Review the prompt before accepting. Run `gemini extensions list` to check for the extension and both skills. Run `gemini mcp list` to check that `dfun` connects to `https://public.domains.fun/mcp`. This uses the GitHub source. The other clients’ ZIPs do not include the Gemini CLI manifest.

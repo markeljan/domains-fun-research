@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "domains-fun-research",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Check deployment hosts against renewal exports offline. Compare domain prices, buyer audiences and public listings without a login.",
   "author": {
     "name": "domains.fun",

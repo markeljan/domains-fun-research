@@ -9,7 +9,7 @@
       "name": "domains-fun-research",
       "source": "./",
       "description": "Check deployment hosts against renewal exports offline. Compare domain prices, buyer audiences and public listings without a login.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "category": "productivity"
     }
   ]
