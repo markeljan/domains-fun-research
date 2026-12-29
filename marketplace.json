@@ -8,8 +8,8 @@
     {
       "name": "domains-fun-research",
       "source": "./",
-      "description": "Estimate domain resale prices, compare sales, find potential buyer audiences and search verified public listings without signing in.",
-      "version": "1.0.3",
+      "description": "Check deployment hosts against renewal exports offline. Compare domain prices, buyer audiences and public listings without a login.",
+      "version": "1.1.0",
       "category": "productivity"
     }
   ]

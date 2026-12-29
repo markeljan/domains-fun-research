@@ -3,7 +3,7 @@ domains.fun connector license
 Copyright 2026 domains.fun. All rights reserved.
 
 You may download, install and use the files in this connector to connect
-a compatible client to domains.fun. You may copy the files within your
+a compatible client to domains.fun or to run its local deployment check. You may copy the files within your
 organization for that purpose. You may provide a copy to the operators
 of a plugin directory for the purpose of reviewing the connector.
 

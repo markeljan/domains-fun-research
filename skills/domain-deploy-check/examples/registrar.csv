@@ -1,0 +1,4 @@
+Domain,Registrar,Expiry,AutoRenew,Status,Premium
+example.com,Namecheap,2027-01-12,Yes,Active,Yes
+example.org,Porkbun,2027-10-16,No,Active,No
+example.net,Namecheap,2026-12-30,,Grace,No

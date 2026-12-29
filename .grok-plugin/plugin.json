@@ -1,7 +1,7 @@
 {
   "name": "domains-fun-research",
-  "version": "1.0.3",
-  "description": "Estimate domain resale prices, compare sales, find potential buyer audiences and search verified public listings without signing in.",
+  "version": "1.1.0",
+  "description": "Check deployment hosts against renewal exports offline. Compare domain prices, buyer audiences and public listings without a login.",
   "author": {
     "name": "domains.fun",
     "url": "https://domains.fun"
@@ -14,7 +14,8 @@
     "domain-names",
     "appraisal",
     "domain-research",
-    "marketplace"
+    "github-pages",
+    "renewals"
   ],
   "logo": "assets/logo.png"
 }
